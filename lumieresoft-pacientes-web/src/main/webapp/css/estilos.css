@@ -1,0 +1,198 @@
+/* LumièreSoft · Estilos del módulo de pacientes (paleta azul de Lumière Derma) */
+:root {
+    --lm-azul-oscuro: #1f3a68;
+    --lm-azul-medio: #2e5c9a;
+    --lm-azul-claro: #e8f0fb;
+    --lm-borde: #c5d6ee;
+    --lm-texto: #1d2733;
+    --lm-exito: #e6f4ea;
+    --lm-error: #fdecec;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: var(--lm-texto);
+    background: #f7faff;
+}
+
+.lm-contenedor {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.lm-encabezado {
+    background: var(--lm-azul-oscuro);
+    color: #fff;
+    padding: 16px 0;
+}
+
+.lm-encabezado .lm-contenedor {
+    display: flex;
+    align-items: baseline;
+    gap: 16px;
+}
+
+.lm-marca {
+    color: #fff;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.lm-subtitulo {
+    color: var(--lm-azul-claro);
+    font-size: 0.9rem;
+}
+
+.lm-titulo-seccion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 28px 0 16px;
+}
+
+.lm-titulo-seccion h1 {
+    color: var(--lm-azul-oscuro);
+    margin: 0;
+}
+
+a {
+    color: var(--lm-azul-medio);
+}
+
+.lm-boton {
+    display: inline-block;
+    background: var(--lm-azul-medio);
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-size: 0.95rem;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.lm-boton:hover {
+    background: var(--lm-azul-oscuro);
+}
+
+.lm-boton-enlace {
+    background: none;
+    border: none;
+    color: #b42318;
+    cursor: pointer;
+    font-size: 0.95rem;
+    padding: 0;
+    text-decoration: underline;
+}
+
+.lm-busqueda {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+input, select {
+    padding: 8px 10px;
+    border: 1px solid var(--lm-borde);
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.lm-tabla {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+}
+
+.lm-tabla th,
+.lm-tabla td {
+    border: 1px solid var(--lm-borde);
+    padding: 8px 10px;
+    text-align: left;
+}
+
+.lm-tabla th {
+    background: var(--lm-azul-claro);
+    color: var(--lm-azul-oscuro);
+}
+
+.lm-acciones {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.lm-acciones form {
+    margin: 0;
+}
+
+.lm-formulario {
+    background: #fff;
+    border: 1px solid var(--lm-borde);
+    border-radius: 8px;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 24px;
+    max-width: 760px;
+}
+
+.lm-campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.lm-campo label {
+    font-weight: 600;
+    color: var(--lm-azul-oscuro);
+}
+
+.lm-campo-check {
+    flex-direction: row;
+    align-items: center;
+}
+
+.lm-formulario .lm-boton {
+    grid-column: 1 / -1;
+    justify-self: start;
+}
+
+.lm-alerta {
+    padding: 12px 16px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.lm-alerta ul {
+    margin: 6px 0 0;
+}
+
+.lm-alerta-exito {
+    background: var(--lm-exito);
+}
+
+.lm-alerta-error {
+    background: var(--lm-error);
+}
+
+.lm-vacio,
+.lm-total,
+.lm-detalle {
+    color: #55627a;
+}
+
+.lm-pie {
+    text-align: center;
+    color: #55627a;
+    padding: 32px 0;
+    font-size: 0.85rem;
+}

@@ -1,0 +1,6 @@
+</main>
+<footer class="lm-pie">
+    <p>LumièreSoft · Lumière Derma Laboratories Colombia S.A.S. · <%= java.time.Year.now() %></p>
+</footer>
+</body>
+</html>
